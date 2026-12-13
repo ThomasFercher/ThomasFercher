@@ -21,10 +21,10 @@ Software engineer and technical lead with a background in cross-platform applica
 ## Professional experience
 
 ### Software Engineer · IMENDO
-**Oct 2025 – Present** · Graz, Austria
+**Oct 2025 – Dec 2026** · Graz, Austria
 
-- Build web applications with React, C# and .NET.
-- Contribute to application architecture and developer tooling.
+- Built web applications with React, C# and .NET.
+- Contributed to application architecture and developer tooling.
 
 ### Technical Lead · LegalSuite
 **Jan 2025 – Present**
