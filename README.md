@@ -2,7 +2,7 @@
 
 **AI Solutions Engineer and Consultant** · Graz, Austria
 
-[Portfolio](https://thomasfercher.github.io/) · [CV](cv.md) · [LinkedIn](https://www.linkedin.com/in/thomas-fercher-8b5040211/) · [Email](mailto:thomas.fercher@outlook.com)
+[Portfolio](https://tfercher.com/) · [CV](cv.md) · [LinkedIn](https://www.linkedin.com/in/thomas-fercher-8b5040211/) · [Email](mailto:thomas.fercher@outlook.com)
 
 I build software with AI agents and design tools that help people work with them. Over the past two years, I’ve used coding agents extensively to explore codebases, implement features and write tests. I set the scope, review the changes and decide what ships.
 

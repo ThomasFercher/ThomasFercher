@@ -4,7 +4,7 @@
 
 **AI Solutions Engineer and Consultant** · Graz, Austria
 
-[thomas.fercher@outlook.com](mailto:thomas.fercher@outlook.com) · [Portfolio](https://thomasfercher.github.io/) · [GitHub](https://github.com/ThomasFercher) · [LinkedIn](https://www.linkedin.com/in/thomas-fercher-8b5040211/)
+[thomas.fercher@outlook.com](mailto:thomas.fercher@outlook.com) · [Portfolio](https://tfercher.com/) · [GitHub](https://github.com/ThomasFercher) · [LinkedIn](https://www.linkedin.com/in/thomas-fercher-8b5040211/)
 
 ## Profile
 
