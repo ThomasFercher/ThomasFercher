@@ -8,7 +8,7 @@ I am a hands-on AI Consultant and software engineer helping teams stay current w
 
 ## Focus areas
 
-- **Frontier models & industry standards:** Vendor-agnostic evaluation across Claude, Codex, Gemini and open protocols like MCP so teams adopt new capabilities without lock-in.
+- **Frontier models, standards & research:** Vendor-agnostic evaluation across Claude, Codex, Gemini and open protocols like MCP, while actively tracking research frontiers like looped models (recurrent-depth architectures) and test-time compute.
 - **Multi-agent orchestration & Agent OS patterns:** Coordinating parallel agents with shared task boards, isolated sandboxes, permission controls and human review checkpoints.
 - **Long-term agent memory & retrieval:** Building deterministic and hybrid context retrieval that compounds across sessions while enforcing strict privacy boundaries.
 - **AI security & system hardening:** Enforcing boundaries at the system level rather than relying on brittle model guardrails, accounting for refusal bypass (abliterated models), prompt injection and automated attacker swarms.

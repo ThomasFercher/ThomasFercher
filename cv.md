@@ -14,7 +14,7 @@ Over the past two years, I have worked daily with parallel multi-agent workflows
 
 ## AI Consulting & Advisory Focus
 
-- **Frontier Models & Industry Standards:** Continuous benchmarking and vendor-agnostic selection across Claude, Codex, Gemini and open standards (MCP), keeping client stacks current without lock-in.
+- **Frontier Models, Standards & Research:** Continuous benchmarking and vendor-agnostic selection across Claude, Codex, Gemini and open standards (MCP), alongside active research tracking emerging architectures such as looped models (recurrent-depth transformers) and test-time compute.
 - **Multi-Agent Orchestration & Agent OS Patterns:** Designing parallel agent workflows, shared task coordination, sandboxing, permission boundaries and human-in-the-loop review gates.
 - **Long-Term Agent Memory & Context Retrieval:** Building deterministic and hybrid retrieval layers that persist decisions across sessions, prevent prompt noise and enforce privacy boundaries.
 - **AI Security & Defense-in-Depth:** Architecting system-level security rather than relying on brittle model guardrails, accounting for modern threats including refusal bypass (abliterated models), prompt injection and automated attacker swarms.
@@ -63,7 +63,7 @@ Over the past two years, I have worked daily with parallel multi-agent workflows
 
 | Area | Tools and experience |
 | --- | --- |
-| AI consulting & standards | Frontier model evaluation (Claude, Codex, Gemini), vendor-agnostic AI strategy, MCP, workflow prototyping, evaluation design |
+| AI consulting & standards | Frontier model evaluation (Claude, Codex, Gemini), vendor-agnostic AI strategy, MCP, workflow prototyping, evaluation design, active research (looped models, test-time compute) |
 | Agentic systems & security | Parallel multi-agent orchestration, Agent OS patterns, long-term memory & context retrieval, sandboxing, least-privilege guardrails, AI threat modeling (refusal bypass/abliteration, automated attacker swarms) |
 | Applications & design | Flutter, Dart, React, TypeScript, Figma, Rive |
 | Backend & data | C#, .NET, Python, Java, Node.js, Bun, PostgreSQL, OpenSearch |
